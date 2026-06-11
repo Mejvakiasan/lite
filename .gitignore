@@ -1,0 +1,70 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+<<<<<<< HEAD
+*.local
+
+=======
+.output
+.vinxi
+.tanstack/**
+.nitro
+*.local
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+
+>>>>>>> 3fa4d4fc4e63805cb83314a4b6c181fcded39a8b
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+<<<<<<< HEAD
+=======
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Firebase cache
+.firebase/
+.firebaserc
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# Ignore all assets
+src/assets/*
+
+# Keep profile folder
+!src/assets/profile/
+!src/assets/profile/**
+
+# Ignore videos everywhere
+*.mp4
+*.mov
+>>>>>>> 3fa4d4fc4e63805cb83314a4b6c181fcded39a8b
